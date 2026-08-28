@@ -69,14 +69,14 @@ Se você criou um ambiente virtual na pasta, ative-o com um dos comandos abaixo:
 (Se aparecer (venv) no começo da linha do terminal, deu certo!)
 
 Passo 3: Instalar os programas necessários
-Copie o comando abaixo, cole no terminal e aperte Enter:
-
-```pip install -r requirements.txt```
+- **Copie o comando abaixo, cole no terminal e aperte Enter:**
+  ```cmd
+  pip install -r requirements.txt
 
 Passo 4: Abrir o sistema
-Copie o comando abaixo, cole no terminal e aperte Enter:
-
-```streamlit run streamlit_app.py```
+- **Copie o comando abaixo, cole no terminal e aperte Enter:**
+  ```cmd
+  streamlit run streamlit_app.py
 
 Pronto! O sistema vai abrir automaticamente uma aba no seu navegador de internet! 🎈
 
