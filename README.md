@@ -56,10 +56,16 @@ python -m venv venv
 .\venv\Scripts\activate
 
 # Linux / macOS
+
 python3 -m venv venv
+
 source venv/bin/activate
+
 Instale as dependências:Bashpip install -r requirements.txt
+
 Execute a aplicação:Bashstreamlit run app/gui.py
+
+
 📁 Estrutura do ProjetoPlaintextagro-monitor/
 ├── app/
 │   ├── clima.py          # Integração com a API Open-Meteo e análise de riscos
