@@ -65,33 +65,32 @@ Se você criou um ambiente virtual na pasta, ative-o com um dos comandos abaixo:
 - **No Prompt de Comando (cmd):**
   ```cmd
   venv\Scripts\activate
-No PowerShell:
 
-PowerShell
-.\venv\Scripts\Activate.ps1
 (Se aparecer (venv) no começo da linha do terminal, deu certo!)
 
 Passo 3: Instalar os programas necessários
 Copie o comando abaixo, cole no terminal e aperte Enter:
 
-pip install -r requirements.txt
+```pip install -r requirements.txt```
 
 Passo 4: Abrir o sistema
 Copie o comando abaixo, cole no terminal e aperte Enter:
 
-streamlit run streamlit_app.py
+```streamlit run streamlit_app.py```
 
 Pronto! O sistema vai abrir automaticamente uma aba no seu navegador de internet! 🎈
 
 # Linux / macOS
+Bash
+```python -m venv venv```
 
-python3 -m venv venv
+```source venv/bin/activate```
 
-source venv/bin/activate
+Instale as dependências: 
+```pip install -r requirements.txt```
 
-Instale as dependências:Bashpip install -r requirements.txt
-
-Execute a aplicação:Bashstreamlit run app/gui.py
+Execute a aplicação:
+```streamlit run app/gui.py```
 
 
 ## 📁 Estrutura do Projeto
