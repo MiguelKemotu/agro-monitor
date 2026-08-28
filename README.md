@@ -80,17 +80,23 @@ Passo 4: Abrir o sistema
 
 Pronto! O sistema vai abrir automaticamente uma aba no seu navegador de internet! 🎈
 
-# Linux / macOS
-Bash
-```python -m venv venv```
+ ### Linux / macOS
 
-```source venv/bin/activate```
+- **Copie o comando abaixo, cole no terminal e aperte Enter:**
+  ```Bash
+    python -m venv venv
 
-Instale as dependências: 
-```pip install -r requirements.txt```
+- **Copie o comando abaixo, cole no terminal e aperte Enter:**
+  ```Bash
+   source venv/bin/activate
 
-Execute a aplicação:
-```streamlit run app/gui.py```
+- **Instale as dependências:**
+  ```Bash
+      pip install -r requirements.txt
+
+- **Execute a aplicação:**
+  ```Bash
+  streamlit run app/gui.py
 
 
 ## 📁 Estrutura do Projeto
