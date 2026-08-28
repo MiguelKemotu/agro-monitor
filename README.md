@@ -66,16 +66,20 @@ Instale as dependências:Bashpip install -r requirements.txt
 Execute a aplicação:Bashstreamlit run app/gui.py
 
 
-📁 Estrutura do ProjetoPlaintextagro-monitor/
+## 📁 Estrutura do Projeto
+
+```text
+agro-monitor/
 ├── app/
 │   ├── clima.py          # Integração com a API Open-Meteo e análise de riscos
 │   ├── database.py       # Conexão e criação das tabelas SQLite
-│   ├── gui.py            # Interface gráfica principal em Streamlit
 │   ├── models.py         # Funções de CRUD para talhões, eventos e colheitas
 │   └── relatorios.py     # Lógica de relatórios e produtividade
 ├── data/
 │   └── safra.db          # Banco de dados SQLite
 ├── main.py               # Script CLI para testes rápidos
+├── streamlit_app.py      # Interface gráfica principal em Streamlit
 ├── requirements.txt      # Dependências do projeto
 └── README.md
-📄 LicençaEste projeto está sob a licença MIT. Veja o arquivo LICENSE para mais detalhes.  Desenvolvido por Miguelkzz 🚀
+
+ Desenvolvido por Miguelkzz 🚀
