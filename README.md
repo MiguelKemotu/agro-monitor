@@ -1,7 +1,7 @@
 </span>
 
 <div align="center">
-<img src="https://desblogada.files.wordpress.com/2021/05/kaka-cordovil-java-developer-2.gif" width="700px" />
+<img src="<img width="1426" height="729" alt="Image" src="https://github.com/user-attachments/assets/16f23e49-02ae-46de-8f2b-15ee3c652a61" />
 </div>
 
 <p align="center">
