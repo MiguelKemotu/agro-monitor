@@ -1,6 +1,10 @@
-<div align="center">
+</span>
 
-![Agro Monitor](<img width="1426" height="729" alt="Image" src="https://github.com/user-attachments/assets/fca3e144-cdc6-4ad4-8c59-4651bc193c6b" />)
+<div align="center">
+<img src="https://desblogada.files.wordpress.com/2021/05/kaka-cordovil-java-developer-2.gif" width="700px" />
+</div>
+
+<p align="center">
 
 # 🌾 Agro Monitor
 
