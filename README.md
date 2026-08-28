@@ -1,9 +1,8 @@
 </span>
 
 <div align="center">
-<img src="<img width="1426" height="729" alt="Image" src="https://github.com/user-attachments/assets/16f23e49-02ae-46de-8f2b-15ee3c652a61" />
+  <img src="https://github.com/user-attachments/assets/16f23e49-02ae-46de-8f2b-15ee3c652a61" width="1426" alt="Capa do Agro Monitor" />
 </div>
-
 <p align="center">
 
 # 🌾 Agro Monitor
