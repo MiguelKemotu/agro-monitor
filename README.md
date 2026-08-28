@@ -1,6 +1,6 @@
 <div align="center">
 
-![Agro Monitor Banner](<img width="1426" height="729" alt="Image" src="https://github.com/user-attachments/assets/fca3e144-cdc6-4ad4-8c59-4651bc193c6b" />)
+![Agro Monitor](<img width="1426" height="729" alt="Image" src="https://github.com/user-attachments/assets/fca3e144-cdc6-4ad4-8c59-4651bc193c6b" />)
 
 # 🌾 Agro Monitor
 
