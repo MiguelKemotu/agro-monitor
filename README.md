@@ -16,14 +16,6 @@
 
 ---
 
-### 📱 Conecte-se comigo
-[![TikTok](https://img.shields.io/badge/TikTok-miguelzinplf-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@miguelzinplf)
-[![Instagram](https://img.shields.io/badge/Instagram-miguelzinplf-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/miguelzinplf)
-
-</div>
-
----
-
 ## 📌 Sobre o Projeto
 
 O **Agro Monitor** é uma solução completa desenvolvida em **Python** e **Streamlit** projetada para otimizar o acompanhamento do ciclo produtivo agrícola. O sistema permite cadastrar talhões com geolocalização, acompanhar a produtividade por hectare, registrar a aplicação de insumos e monitorar o clima em tempo real com alertas de risco.
