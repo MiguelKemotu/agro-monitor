@@ -51,9 +51,37 @@ Certifique-se de ter o **Python 3.9+** e o **Git** instalados na sua máquina.
    ```bash
    git clone [https://github.com/Miguelkzz/agro-monitor.git](https://github.com/Miguelkzz/agro-monitor.git)
    cd agro-monitor
-Crie e ative um ambiente virtual:Bash# Windows
-python -m venv venv
-.\venv\Scripts\activate
+### 🟢 Opção 1: Rodando pelo Windows (Mais Simples)
+
+#### Passo 1: Abrir a pasta no Terminal
+1. Baixe o projeto e abra a pasta `agro-monitor` no seu computador.
+2. Na parte de cima da pasta (onde fica escrito o endereço do caminho), clique na barra de texto.
+3. Digite **`cmd`** e aperte a tecla **Enter**.
+*(Uma janela preta do Prompt de Comando vai se abrir).*
+
+#### Passo 2: Entrar no ambiente virtual (Modo isolado/venv)
+Se você criou um ambiente virtual na pasta, ative-o com um dos comandos abaixo:
+
+- **No Prompt de Comando (cmd):**
+  ```cmd
+  venv\Scripts\activate
+No PowerShell:
+
+PowerShell
+.\venv\Scripts\Activate.ps1
+(Se aparecer (venv) no começo da linha do terminal, deu certo!)
+
+Passo 3: Instalar os programas necessários
+Copie o comando abaixo, cole no terminal e aperte Enter:
+
+pip install -r requirements.txt
+
+Passo 4: Abrir o sistema
+Copie o comando abaixo, cole no terminal e aperte Enter:
+
+streamlit run streamlit_app.py
+
+Pronto! O sistema vai abrir automaticamente uma aba no seu navegador de internet! 🎈
 
 # Linux / macOS
 
