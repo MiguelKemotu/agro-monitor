@@ -64,6 +64,9 @@ Se você criou um ambiente virtual na pasta, ative-o com um dos comandos abaixo:
 
 - **No Prompt de Comando (cmd):**
   ```cmd
+  python -m venv venv
+- **No Prompt de Comando (cmd):**
+  ```cmd
   venv\Scripts\activate
 
 (Se aparecer (venv) no começo da linha do terminal, deu certo!)
